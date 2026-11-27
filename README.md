@@ -10,6 +10,10 @@ I'm interested in Artificial Intelligence, Machine Learning, and Software Develo
 ### 🎓 Education
 - BEng (Hons) Software Engineering – Currently Studying
 - HND in Information Technology – Completed
+  
+### 📜 Certifications
+- NVQ Level 4 – Web Development (2024)
+- Professional English
 
 ### 💻 Technologies & Skills
 - Java
