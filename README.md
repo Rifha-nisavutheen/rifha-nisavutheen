@@ -1,4 +1,40 @@
-## Hi there 👋
+
+# Hi, I'm Rifha Nisavutheen 👋
+
+### Software Engineering Student | Aspiring AI Engineer
+
+I'm currently pursuing a BEng (Hons) in Software Engineering at Metropolitan University London.
+
+I'm interested in Artificial Intelligence, Machine Learning, and Software Development.
+
+### 🎓 Education
+- BEng (Hons) Software Engineering – Currently Studying
+- HND in Information Technology – Completed
+
+### 💻 Technologies & Skills
+- Java
+- Python (Basics)
+- React Native
+- Node.js
+- MongoDB
+- HTML, CSS, JavaScript
+
+### 📂 Projects
+- Banking Application – Java
+- E-Commerce Mobile Application – React Native, Node.js, MongoDB
+
+### 🎯 Career Goal
+My goal is to become an AI Engineer and build useful technology solutions through continuous learning and practical projects.
+
+### 🌱 Currently Learning
+- Python
+- Artificial Intelligence
+- Machine Learning
+- Git & GitHub
+
+### 📫 Connect With Me
+- GitHub: [My GitHub Profile](https://github.com/rifha-nisavutheen)
+cs
 
 <!--
 **Rifha-nisavutheen/rifha-nisavutheen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
